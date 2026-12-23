@@ -1,0 +1,9 @@
+edge-tts
+faster-whisper
+sherpa-onnx
+lameenc
+websockets
+numpy
+soundfile
+onnxruntime
+requests

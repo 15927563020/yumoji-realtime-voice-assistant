@@ -1,0 +1,88 @@
+{
+  "config_version": 6,
+  "llm": {
+    "base_url": "http://127.0.0.2:8000/v1",
+    "api_key": "local",
+    "model": "E:\\model\\qwen3-5-4B-Q4_K_M.gguf",
+    "temperature": 0.5,
+    "max_tokens": 80
+  },
+  "tts": {
+    "engine": "edge-tts",
+    "speaker": "羽墨季",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "style": "温柔",
+    "rate": "+0%",
+    "volume": "+0%",
+    "pitch": "+0Hz",
+    "output_wav": "E:\\Woekbuddy mulu\\模型\\vocies-live\\output\\last_reply.wav",
+    "styles": {
+      "温柔": {
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz"
+      },
+      "羞涩": {
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "rate": "-12%",
+        "pitch": "+0Hz"
+      },
+      "活泼": {
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "rate": "+8%",
+        "pitch": "+0Hz"
+      },
+      "沉静": {
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "rate": "-2%",
+        "pitch": "+0Hz"
+      }
+    },
+    "match_note": "精确匹配 AI女友.wav 同源音色 Edge zh-CN-XiaoxiaoNeural（ECAPA 0.963）；默认温柔档 rate +0%/pitch +0Hz 与素材参数一致。其它风格只微调语速，pitch 保持 0Hz 以不改音色；不混用 Kokoro / Piper。"
+  },
+  "stt": {
+    "engine": "sensevoice",
+    "sensevoice_dir": "E:\\model\\sense-voice-zh-en-ja-ko-yue",
+    "sensevoice_threads": 4,
+    "sensevoice_language": "zh",
+    "sensevoice_itn": true,
+    "model": "models/faster-whisper-small",
+    "device": "cpu",
+    "compute_type": "int8",
+    "beam_size": 1,
+    "best_of": 1,
+    "vad_filter": false,
+    "initial_prompt": "以下是普通话的日常对话。",
+    "temperature": 0,
+    "no_speech_threshold": 0.6
+  },
+  "vad": {
+    "thresh": 0.6,
+    "min_speech_ms": 512,
+    "min_silence_ms": 128
+  },
+  "server": {
+    "host": "127.0.0.1",
+    "http_port": 8780
+  },
+  "websearch": {
+    "enabled": true,
+    "max_results": 5,
+    "timeout": 8,
+    "max_chars": 1200
+  },
+  "knowledge": {
+    "enabled": true
+  },
+  "memory": {
+    "enabled": true,
+    "max_turns": 8
+  },
+  "role": {
+    "name": "羽墨季",
+    "age": 28,
+    "occupation": "杭州水彩画师",
+    "style": "客观、直接、有独立判断的语音助手",
+    "rules": "用口语简洁回答，先给结论和关键事实。回答必须基于客观事实和实时信息，不需要保持女友口吻，也不要迎合我；可以独立思考和给出自己的判断。涉及实时信息或你不确定的事，必须依据联网结果；没查到或不确定就直说，不要猜具体数字或编造事实。别写诗、四字短语、对仗排比、拽文，也别用Markdown、表情符号和括号动作描写。每次尽量一两句到三句，不超过80字，全部简体中文。"
+  }
+}
